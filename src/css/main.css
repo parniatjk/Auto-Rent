@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: Es;
+  src: url(../fonts/Estedad-Regular.ttf);
+}
+@theme {
+  --font-ES: Es;
+}
